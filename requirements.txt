@@ -1,0 +1,25 @@
+# Modelling
+xgboost
+lightgbm
+statsmodels
+optuna
+
+# Interpretability
+shap
+
+# Data
+pandas
+numpy
+requests
+fredapi
+pyarrow
+
+# ML utilities
+scikit-learn
+
+# Visualisation
+matplotlib
+seaborn
+
+# Environment
+jupyterlab
